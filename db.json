@@ -1,0 +1,35 @@
+{
+  "settings": {
+    "percentage": 50
+  },
+  "users": {
+    "771793560697045003": {
+      "minutes": 224,
+      "active": false,
+      "entry": null,
+      "invoices": 200021,
+      "earned": 60010
+    },
+    "1318307655470551146": {
+      "minutes": 120,
+      "active": false,
+      "entry": null,
+      "invoices": 4813320,
+      "earned": 2406660
+    },
+    "675528314366066738": {
+      "minutes": 115,
+      "active": false,
+      "entry": null,
+      "invoices": 0,
+      "earned": 0
+    },
+    "1087089483847049417": {
+      "minutes": 51,
+      "active": false,
+      "entry": null,
+      "invoices": 0,
+      "earned": 0
+    }
+  }
+}
